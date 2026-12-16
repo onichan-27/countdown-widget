@@ -4,16 +4,34 @@ A small always-on-desktop countdown widget for macOS. Each upcoming event shows 
 
 ![Themes](docs/themes.png)
 
-## Build and run
+## Install on a Mac
 
-Needs macOS 13 or later and the Xcode command line tools (`xcode-select --install`).
+Needs macOS 13 or later.
 
-```bash
-./build.sh
-open Countdown.app
-```
+1. Install the command line tools: open Terminal and run `xcode-select --install`. Click Install in the box that appears. Skip this if it says they are already installed.
+2. Download the code:
+   ```bash
+   git clone https://github.com/onichan-27/countdown-widget.git
+   cd countdown-widget
+   ```
+3. Build it. This takes under a minute and makes `Countdown.app`:
+   ```bash
+   ./build.sh
+   ```
+4. Start it:
+   ```bash
+   open Countdown.app
+   ```
+   If macOS says it can't verify the app, right-click `Countdown.app`, choose **Open**, then click **Open** again. The app is signed ad hoc, not by Apple.
+5. Add your events with the **+** on the widget (see below).
+6. To open it at every login, right-click the widget and turn on **Start at Login**. If macOS asks, allow it in System Settings under Login Items.
+7. To quit, right-click the widget and choose **Quit**.
 
-`build.sh` compiles `main.swift` with `swiftc` and signs the app ad hoc, so there is no Xcode project.
+`build.sh` compiles `main.swift` with `swiftc`, so there is no Xcode project. To open it again later, double-click `Countdown.app`.
+
+## Windows
+
+The widget only runs on macOS: it uses Apple's Swift and AppKit and has no Windows version yet.
 
 ## Adding events
 

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Countdown Events</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'">
+<link rel="stylesheet" href="events.css"></head>
+<body>
+<main>
+  <form id="form" autocomplete="off">
+    <h2 id="formTitle">New event</h2>
+    <label>Event name<input id="name" type="text" maxlength="80" placeholder="Event name" autofocus></label>
+    <div class="two">
+      <label>Date<input id="date" type="date" required></label>
+      <label>Time<input id="time" type="time" required></label>
+    </div>
+    <label>Look<select id="look"></select></label>
+    <p class="hint" id="hint" aria-live="polite"></p>
+    <div class="buttons"><button id="save" class="primary" type="submit">Add Event</button><button id="cancel" type="button" hidden>Cancel</button></div>
+    <p class="hint">Times are India time.</p>
+  </form>
+  <section>
+    <h2>Your events</h2>
+    <ul id="list"></ul>
+    <p id="emptyMsg" class="hint">Events you add will show up here.</p>
+    <div id="undo" class="undo" hidden><span id="undoText"></span><button id="undoBtn" type="button">Undo</button></div>
+    <p id="message" class="error" role="alert"></p>
+    <button id="openFile" class="link" type="button">Open events file</button>
+  </section>
+</main>
+<script src="core.js"></script><script src="events.js"></script>
+</body></html>

@@ -85,7 +85,7 @@ On Windows the same window looks like this:
 
 ![Events window on Windows](docs/windows-events.png)
 
-On a Mac, events are stored in `~/Library/Application Support/CountdownWidget/events.json` (on Windows, `%APPDATA%\\CountdownWidget\\events.json`). You can also edit that file by hand (right-click, **Open File**); changes show up within a second:
+On a Mac, events are stored in `~/Library/Application Support/CountdownWidget/events.json` (on Windows, `%APPDATA%\CountdownWidget\events.json`). You can also edit that file by hand (right-click, **Open File**); changes show up within a second:
 
 ```json
 [

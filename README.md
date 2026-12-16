@@ -27,7 +27,17 @@ Needs macOS 13 or later.
 6. To open it at every login, right-click the widget and turn on **Start at Login**. If macOS asks, allow it in System Settings under Login Items.
 7. To quit, right-click the widget and choose **Quit**.
 
-`build.sh` compiles `main.swift` with `swiftc`, so there is no Xcode project. To open it again later, double-click `Countdown.app`.
+`build.sh` compiles `main.swift` with `swiftc`, so there is no Xcode project.
+
+### Open it again after quitting
+
+Double-click `Countdown.app`. To make that easier, put a shortcut on your Desktop by running this once from the `countdown-widget` folder:
+
+```bash
+ln -s "$PWD/Countdown.app" ~/Desktop/Countdown.app
+```
+
+Then double-click **Countdown** on your Desktop whenever you want the widget back. Keep the `countdown-widget` folder where it is, because the shortcut opens the app inside it. For one-click opening, drag the app to your Dock.
 
 ## Windows
 
